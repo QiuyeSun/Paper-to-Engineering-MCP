@@ -2,7 +2,7 @@
 
 Run power-flow experiments from an MCP client on your own machine. The server can find a published method, check whether its assumptions fit a target network, run an available implementation, and verify the resulting network equations. It includes the IES134 electricity, gas, heating and cooling test system.
 
-**[Download the installable bundle (v0.4.0, p2e-mcp.zip)](https://github.com/QiuyeSun/Paper-to-Engineering-MCP/releases/tag/v0.4.0)** · [Release notes](https://github.com/QiuyeSun/Paper-to-Engineering-MCP/releases) · [Research project](https://github.com/QiuyeSun/Paper-to-Engineering)
+**[Download the installable bundle (v0.4.0, p2e-mcp.zip)](https://github.com/QiuyeSun/Paper-to-Engineering-MCP/releases/latest/download/p2e-mcp.zip)** · [Release notes](https://github.com/QiuyeSun/Paper-to-Engineering-MCP/releases) · [Research project](https://github.com/QiuyeSun/Paper-to-Engineering)
 
 ## Install on macOS or Linux
 
