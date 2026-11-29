@@ -2,31 +2,31 @@
 
 Run power-flow experiments from an MCP client on your own machine. The server can find a published method, check whether its assumptions fit a target network, run an available implementation, and verify the resulting network equations. It includes the IES134 electricity, gas, heating and cooling test system.
 
-**[Download the installable bundle](https://github.com/QiuyeSun/Paper-to-Engineering-MCP/releases/latest/download/ai4r-mcp.zip)** · [Release notes](https://github.com/QiuyeSun/Paper-to-Engineering-MCP/releases) · [Research project](https://github.com/QiuyeSun/Paper-to-Engineering)
+**[Download the installable bundle (v0.4.0, p2e-mcp.zip)](https://github.com/QiuyeSun/Paper-to-Engineering-MCP/releases/tag/v0.4.0)** · [Release notes](https://github.com/QiuyeSun/Paper-to-Engineering-MCP/releases) · [Research project](https://github.com/QiuyeSun/Paper-to-Engineering)
 
 ## Install on macOS or Linux
 
-Download `ai4r-mcp.zip` using the link above. The archive contains the Python source, method records, executable cases, data, attribution notices, and a Chinese and English setup guide. From the download directory, using Python 3.11:
+Download `p2e-mcp.zip` using the link above. The archive contains the Python source, method records, executable cases, data, attribution notices, and a Chinese and English setup guide. From the download directory, using Python 3.11:
 
 ```sh
-unzip ai4r-mcp.zip
-cd ai4r-mcp
+unzip p2e-mcp.zip
+cd p2e-mcp
 python3.11 -m venv .venv
 .venv/bin/python -m pip install '.[exec]'
-.venv/bin/ai4r-mcp --version
+.venv/bin/p2e-mcp --version
 ```
 
 In your MCP client, add a **stdio** server. Set the command to the absolute path printed by the following command and leave the arguments empty.
 
 ```sh
-echo "$PWD/.venv/bin/ai4r-mcp"
+echo "$PWD/.venv/bin/p2e-mcp"
 ```
 
 ## Try the IES134 base case
 
-Ask the client to call `run_ies134_powerflow` with `{"condition":"base"}`. In the tested v0.3.0 bundle, the base case converges, passes the independent equation checks and returns a minimum voltage of approximately **0.975748 p.u. at N129**. The local server can run this example without a model API key.
+Ask the client to call `run_ies134_powerflow` with `{"condition":"base"}`. In the tested v0.4.0 bundle, the base case converges, passes the independent equation checks and returns a minimum voltage of approximately **0.975748 p.u. at N129**. The local server can run this example without a model API key.
 
-To explore a paper implementation, call `list_method_packages` and choose an entry. The v0.3.0 bundle exposes 12 tools and contains 241 method records, three executable paper-method packages and nine class baselines. The bundled README documents the inputs, units and verification status for each tool.
+To explore a paper implementation, call `list_method_packages` and choose an entry. The v0.4.0 bundle exposes 12 tools and contains 241 method records, three executable paper-method packages and nine class baselines. The bundled README documents the inputs, units and verification status for each tool.
 
 ## 中文使用说明
 
